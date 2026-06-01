@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<querylist>
+	<query name="Номенклатура">
+		<text>ВЫБРАТЬ
+	Продажи.Номенклатура КАК Номенклатура,
+	Продажи.Клиент КАК Клиент,
+	Продажи.Договор КАК Договор,
+	Продажи.Мастер КАК Мастер,
+	Продажи.Количество КАК Количество,
+	Продажи.Сумма КАК Сумма
+ИЗ
+	РегистрНакопления.Продажи КАК Продажи
+</text>
+		<textSQL>
+
+		</textSQL>
+		<planSQL>
+
+		</planSQL>
+		<typeSQL>
+
+		</typeSQL>
+		<parameters>
+			<parameter name="Ссылка" type="DocumentRef.ОказаниеУслуг" value="574bf635-2085-11f1-aeeb-b637eac39396"/>
+		</parameters>
+	</query>
+</querylist>
